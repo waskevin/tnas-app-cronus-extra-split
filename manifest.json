@@ -1,0 +1,21 @@
+{
+  "base_id": "cronus-extra-tnas",
+  "version": "1.0.0",
+  "records": [
+    {
+      "platform": "aarch64",
+      "app_id": "cronus-extra-tnas-arm64",
+      "path": "cronus-extra-tnas_aarch64_1.0.0.tar.gz",
+      "sha256": "e78dd83205c702d7c6db305d19eaa3a367f8590f21e7bcd168bea9948057c2d1"
+    },
+    {
+      "platform": "x86_64",
+      "app_id": "cronus-extra-tnas-x86_64",
+      "path": "cronus-extra-tnas_x86_64_1.0.0.tar.gz",
+      "sha256": "b132b4a8f2c7142bc0be2c76f25be6b53b5d45365490c4d6866f4a63cfdc5484"
+    }
+  ],
+  "status": "offline_split_package_prepared",
+  "source_archives_untouched": true,
+  "terramaster_submission": false
+}
